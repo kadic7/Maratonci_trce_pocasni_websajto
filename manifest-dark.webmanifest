@@ -1,0 +1,24 @@
+{
+  "name": "Beogradski maraton 2027",
+  "short_name": "Maraton 2027",
+  "description": "Plan pripreme i praćenje treninga za Beogradski maraton 2027.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131416",
+  "theme_color": "#131416",
+  "icons": [
+    {
+      "src": "./icon-dark-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-dark-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
