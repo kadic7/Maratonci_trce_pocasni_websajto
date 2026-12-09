@@ -1032,7 +1032,7 @@ function subscribe(){
 
 // Week selection from the date pill and fixed mobile section navigation.
 const weekSelectControl=$("#weekSelect");
-if(weekSelectControl){weekSelectControl.innerHTML=WEEKS.map(w=>`<option value="${w.n}">Nedelja ${w.n} · ${dateRangeLabel(w)}</option>`).join("");weekSelectControl.addEventListener("change",e=>showWeek(e.target.value,true));}
+if(weekSelectControl){weekSelectControl.innerHTML=WEEKS.map(w=>`<option value="${w.n}">Nedelja ${w.n} · ${dateRangeLabel(w)}</option>`).join("");weekSelectControl.value=String(selectedWeek);weekSelectControl.addEventListener("change",e=>showWeek(e.target.value,true));}
 const mobileLinks=Array.from(document.querySelectorAll(".mobile-bottom-link"));
 function syncMobileNav(){const targets=mobileLinks.map(a=>({a,el:$("#"+a.dataset.target)})).filter(x=>x.el);let active=targets[0];for(const item of targets){if(item.el.getBoundingClientRect().top<=150)active=item;}mobileLinks.forEach(a=>a.classList.toggle("is-active",a===active?.a));}
 window.addEventListener("scroll",syncMobileNav,{passive:true});window.addEventListener("resize",syncMobileNav);mobileLinks.forEach(a=>a.addEventListener("click",()=>{mobileLinks.forEach(x=>x.classList.toggle("is-active",x===a));}));
